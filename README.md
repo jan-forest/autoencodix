@@ -1,5 +1,15 @@
 # AUTOENCODIX
 
+# :information_source: New version :information_source:
+
+A Python-package version of AUTOENCODIX is now available via [PyPi](https://pypi.org/project/autoencodix/)
+
+:construction: All future development is moved to this repo: [autoencodix_package](https://github.com/jan-forest/autoencodix_package) :construction:
+
+And checkout our Hugging Face page for pretrained models and related resources: https://huggingface.co/autoencodix 
+
+# Framework summary 
+
 Autoencoders are deep-learning based networks for dimension reduction and embedding by a combination of compressing encoder and decoder structure for non-linear and multi-modal data integration with promising application to complex biological data from large-scale omics measurements. Current ongoing research and publication provide many exciting architectures and implementations of autoencoders. However, there is a lack of easy-to-use and unified implementation covering the whole pipeline of autoencoder application.
 Consequently, we present `AUTOENCODIX` with the following features:
 - Multi-modal data integration for any numerical or categorical data
@@ -29,11 +39,6 @@ Please, use this to cite our work when using our framework:
   publisher={Nature Publishing Group US New York}
 }
 ```
-# :information_source: Future :information_source:
-
-A Python-package version of AUTOENCODIX is currently under development and will substitute future development of AUTOENCODIX. 
-
-:construction: You can check out the progress in this repo: [autoencodix_package](https://github.com/jan-forest/autoencodix_package) :construction:
 
 
 # Table of contents
